@@ -2,6 +2,7 @@
 
 ![Demo App](/frontend/public/readme.png)
 
+Live Link : https://streamify-7xq1.onrender.com/
 Highlights:
 
 - 🌐 Real-time Messaging with Typing Indicators & Reactions
